@@ -1,9 +1,6 @@
-Videos of interest organized by themes   
-_click on screenshot - opens in new window_
+Playlist of Youtube videos.
+
+_click on screenshot and new window will open_
 
 
----
-
-###Molecular Biology   
-
-[![geneexp](http://eagle.fish.washington.edu/cnidarian/skitch/▶_Lodish_et_al_2000_Gene_Expression_-_YouTube_1A571DD3.png)](http://youtu.be/bk7PW1FKMTI)
+[![pl](http://eagle.fish.washington.edu/cnidarian/skitch/austral_-_YouTube_1A571F35.png)](https://www.youtube.com/playlist?list=PLLDVqNxOKWsRYKBHZpYLLFMqdMwrG6T7l)
