@@ -1,7 +1,50 @@
-#Core Computational Skills - Setup & Bash
+#Core Computational Skills - Setup & Unix
 
-Objective: Set-up computing environments for bioinformatics analysis and learn basic unix commands. Many of the latter educational material has been adapted from Software Carpentry.
+**Objective:** Set-up computing environments for bioinformatics analysis and learn basic unix commands. Many of the latter educational material has been adapted from Software Carpentry.
 
+---
+###Cloud based services
+
+* [GitHub](https://github.com); Clients [Mac](https://mac.github.com) - [Windows](https://windows.github.com)
+* [iPlant Collaborative](http://www.iplantcollaborative.org)
+* [SQLShare](https://sqlshare.escience.washington.edu) _Google Account needed_
+* [SageMath Cloud](https://cloud.sagemath.com) _can wait for invite_
+* [Galaxy](https://usegalaxy.org)
+
+
+###Local Software
+
+* [IPython](http://ipython.org)
+
+
+---
+#Setup and Tasks: 
+
+GitHub      
+
+* Create Repository  ??? fork?  
+* Answer Issue #    
+
+iPlant Collaborative
+
+* Open Discovery Environment    
+* Copy Files    
+* Start Job    
+
+
+SQLShare   
+  
+* Run Query to ....
+
+SageMath Cloud
+
+* Create Account
+* Start project 
+* Open new terminal
+
+Galaxy
+
+* Create Acccount
 
 
 
@@ -10,17 +53,22 @@ Objective: Set-up computing environments for bioinformatics analysis and learn b
 
 
 --- 
-*credit swcarpentry/shell-novice/01-filedir*
-![sc](http://eagle.fish.washington.edu/cnidarian/skitch/Files_and_Directories_1A575F8C.png) 
+#The Unix Shell
 
-http://sophieclayton.github.io/2015-01-15-uw/novice/shell/00-intro.html
+*credit*:    
+[![sc](http://eagle.fish.washington.edu/cnidarian/skitch/Files_and_Directories_1A575F8C.png)](http://software-carpentry.org/)     
+see also    
+<http://sophieclayton.github.io/2015-01-15-uw/novice/shell/>
+
+---
+
+#Intro
 
 > ## Learning Objectives
 >
 > *   Explain the similarities and differences between a file and a directory.
 > *   Translate an absolute path into a relative path and vice versa.
 > *   Construct absolute and relative paths that identify specific files and directories.
-> *   Explain the steps in the shell's read-run-print cycle.
 > *   Identify the actual command, flags, and filenames in a command-line call.
 > *   Demonstrate the use of tab completion, and explain its advantages.
 
@@ -82,7 +130,7 @@ $ pwd
 ``` 
 /users/nelle
 ```
-
+<!---
 > ## Alphabet Soup 
 > 
 > If the command to find out who we are is `whoami`, the command to find
@@ -96,6 +144,9 @@ $ pwd
 > its jargon. The result is as inconsistent as the roolz uv Inglish
 > speling, but we're stuck with it now.
 
+--->
+
+---
 To understand what a "home directory" is,
 let's have a look at how the file system as a whole is organized.
 At the top is the **root directory**
@@ -120,8 +171,8 @@ because its name begins with `/`.
 
 Underneath `/users`,
 we find one directory for each user with an account on this machine.
-The Mummy's files are stored in `/users/imhotep`,
-Wolfman's in `/users/larry`,
+The Mummy's files are stored in `/users/gorgon`,
+Wolfman's in `/users/dru`,
 and ours in `/users/nelle`,
 which is why `nelle` is the last part of the directory's name.
 
@@ -131,6 +182,8 @@ which is why `nelle` is the last part of the directory's name.
 > When it appears at the front of a file or directory name,
 > it refers to the root directory. When it appears *inside* a name,
 > it's just a separator.
+
+##ls
 
 Let's see what's in Nelle's home directory by running `ls`,
 which stands for "listing":
@@ -170,6 +223,8 @@ without it,
 the shell thinks we're trying to run a command called `ls-F`,
 which doesn't exist.
 
+
+<!--
 > ## What's In A Name?
 > 
 > You may have noticed that all of Nelle's files' names are "something dot
@@ -191,11 +246,17 @@ which doesn't exist.
 > cause the operating system to try to open it with a music player
 > when someone double-clicks it.
 
+
+-->
+
+
+##relative path
 Now let's take a look at what's in Nelle's `data` directory by running `ls -F data`,
 i.e.,
 the command `ls` with the **arguments** `-F` and `data`.
 The second argument --- the one *without* a leading dash --- tells `ls` that
 we want a listing of something other than our current working directory:
+
 
 ```
 $ ls -F data
@@ -218,6 +279,7 @@ And it doesn't begin with a slash because it's a **relative path**,
 i.e., it tells `ls` how to find something from where we are,
 rather than from the root of the file system.
 
+<!--
 > ## Parameters vs. Arguments {.callout}
 >
 > According to [Wikipedia](link),
@@ -228,6 +290,9 @@ rather than from the root of the file system.
 > most people use them interchangeably or inconsistently,
 > so we will too.
 
+-->
+
+##absolute path
 If we run `ls -F /data` (*with* a leading slash) we get a different answer,
 because `/data` is an **absolute path**:
 
@@ -302,12 +367,14 @@ $ cd /users/nelle
 
 but it's almost always simpler to use `cd ..` to go up one level:
 
-```$ pwd
 ```
-``` {.output}
+$ pwd
+```
+``` 
 /users/nelle/data
 ```
-```$ cd ..
+```
+$ cd ..
 ```
 
 `..` is a special directory name meaning
@@ -317,18 +384,20 @@ the **parent** of the current directory.
 Sure enough,
 if we run `pwd` after running `cd ..`, we're back in `/users/nelle`:
 
-```$ pwd
 ```
-``` {.output}
+$ pwd
+```
+```
 /users/nelle
 ```
 
 The special directory `..` doesn't usually show up when we run `ls`.
 If we want to display it, we can give `ls` the `-a` flag:
 
-```$ ls -F -a
 ```
-``` {.output}
+$ ls -F -a
+```
+``` 
 ./          Desktop/             pizza.cfg
 ../         molecules/           solar.pdf
 creatures/  north-pacific-gyre/  writing/
@@ -344,6 +413,7 @@ which means "the current working directory".
 It may seem redundant to have a name for it,
 but we'll see some uses for it soon.
 
+<!--
 > ## Orthogonality {.callout}
 > 
 > The special names `.` and `..` don't belong to `ls`;
@@ -355,8 +425,9 @@ but we'll see some uses for it soon.
 > programmers say they are **orthogonal**:
 > Orthogonal systems tend to be easier for people to learn
 > because there are fewer special cases and exceptions to keep track of.
+> --->
 
-### Nelle's Pipeline: Organizing Files
+##Nelle's Pipeline: Organizing Files
 
 Knowing just this much about files and directories,
 Nelle is ready to organize the files that the protein assay machine will create.
@@ -392,14 +463,16 @@ All 1520 files will go into the same directory.
 If she is in her home directory,
 Nelle can see what files she has using the command:
 
-```$ ls north-pacific-gyre/2012-07-03/
+```
+$ ls north-pacific-gyre/2012-07-03/
 ```
 
 This is a lot to type,
 but she can let the shell do most of the work.
 If she types:
 
-```$ ls nor
+```
+$ ls nor
 ```
 
 and then presses tab,
@@ -433,9 +506,9 @@ and we will see it in many other tools as we go on.
 * Most files' names are `something.extension`. The extension isn't required, and doesn't guarantee anything, but is normally used to indicate the type of data in the file.
 * Most commands take options (flags) which begin with a '-'.
 
+<!--
 
-
-
+#Quiz
 
 <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Files_and_Directories_1A575F26.png" alt="Filesystem for Challenge Questions" />
 
@@ -475,10 +548,8 @@ and we will see it in many other tools as we go on.
 >
 > What does the command `ls` do when used with the -s and -h arguments?
 
+-->
 ---
-#next
-
-[Source](http://sophieclayton.github.io/2015-01-15-uw/novice/shell/02-create.html "Permalink to Creating Things")
 
 # Creating Things
 
@@ -523,11 +594,10 @@ Let's change our working directory to `thesis` using `cd`, then run a text edito
     $ cd thesis
     $ nano draft.txt
 
-&gt; #### Which Editor?
-&gt;
-&gt; When we say, "`nano` is a text editor," we really do mean "text": it can only work with plain character data, not tables, images, or any other human-friendly media. We use it in examples because almost anyone can drive it anywhere without training, but please use something more powerful for real work. On Unix systems (such as Linux and Mac OS X), many programmers use [Emacs][1] or [Vim][2] (both of which are completely unintuitive, even by Unix standards), or a graphical editor such as [Gedit][3]. On Windows, you may wish to use [Notepad++][4].
-&gt;
-&gt; No matter what editor you use, you will need to know where it searches for and saves files. If you start it from the shell, it will (probably) use your current working directory as its default location. If you use your computer's start menu, it may want to save files in your desktop or documents directory instead. You can change this by navigating to another directory the first time you "Save As…"
+#### Which Editor?
+When we say, "`nano` is a text editor," we really do mean "text": it can only work with plain character data, not tables, images, or any other human-friendly media. We use it in examples because almost anyone can drive it anywhere without training, but please use something more powerful for real work. On Unix systems (such as Linux and Mac OS X), many programmers use [Emacs][1] or [Vim][2] (both of which are completely unintuitive, even by Unix standards), or a graphical editor such as [Gedit][3]. On Windows, you may wish to use [Notepad++][4]. On a Mac, [TextWrangler](http://www.barebones.com/products/textwrangler/) is an option.
+
+No matter what editor you use, you will need to know where it searches for and saves files. If you start it from the shell, it will (probably) use your current working directory as its default location. If you use your computer's start menu, it may want to save files in your desktop or documents directory instead. You can change this by navigating to another directory the first time you "Save As…"
 
 Let's type in a few lines of text, then use Control-O to write our data to disk:
 
@@ -547,10 +617,10 @@ This command removes files ("rm" is short for "remove"). If we run `ls` again, i
 
     $ ls
 
-&gt; #### Deleting Is Forever
-&gt;
-&gt; Unix doesn't have a trash bin: when we delete files, they are unhooked from the file system so that their storage space on disk can be recycled. Tools for finding and recovering deleted files do exist, but there's no guarantee they'll work in any particular situation, since the computer may recycle the file's disk space right away.
+#### Deleting Is Forever
+Unix doesn't have a trash bin: when we delete files, they are unhooked from the file system so that their storage space on disk can be recycled. Tools for finding and recovering deleted files do exist, but there's no guarantee they'll work in any particular situation, since the computer may recycle the file's disk space right away.
 
+<!--
 Let's re-create that file and then move up one directory to `/users/nelle` using `cd ..`:
 
     $ pwd
@@ -692,6 +762,7 @@ What does `cp` do when given three or more filenames, as in:
     $ cp intro.txt methods.txt survey.txt
 
 The command `ls -R` lists the contents of directories recursively, i.e., lists their sub-directories, sub-sub-directories, and so on in alphabetical order at each level. The command `ls -t` lists things by time of last change, with most recently changed files or directories first. In what order does `ls -R -t` display things?
+-->
 
 [1]: http://www.gnu.org/software/emacs/
 [2]: http://www.vim.org/
@@ -700,15 +771,11 @@ The command `ls -R` lists the contents of directories recursively, i.e., lists t
 [5]: http://sophieclayton.github.io/img/nano-screenshot.png
 
 
-[Source](http://sophieclayton.github.io/2015-01-15-uw/novice/shell/03-pipefilter.html "Permalink to Pipes and Filters")
+---
 
 # Pipes and Filters
 
-[Fork me on GitHub][1]
 
-[ ![Software Carpentry banner][2] ][3]
-
-# Pipes and Filters
 
 #### Objectives
 
@@ -724,6 +791,8 @@ Now that we know a few basic commands, we can finally look at the shell's most p
 
     cubane.pdb    ethane.pdb    methane.pdb
     octane.pdb    pentane.pdb   propane.pdb
+    
+##word count
 
 Let's go into that directory with `cd` and run the command `wc *.pdb`. `wc` is the "word count" command: it counts the number of lines, words, and characters in files. The `*` in `*.pdb` matches zero or more characters, so the shell turns `*.pdb` into a complete list of `.pdb` files:
 
@@ -738,9 +807,8 @@ Let's go into that directory with `cd` and run the command `wc *.pdb`. `wc` is t
       15  111  825 propane.pdb
      107  819 6081 total
 
-&gt; #### Wildcards
-&gt;
-&gt; `*` is a [wildcard][4]. It matches zero or more characters, so `*.pdb` matches `ethane.pdb`, `propane.pdb`, and so on. On the other hand, `p*.pdb` only matches `pentane.pdb` and `propane.pdb`, because the 'p' at the front only matches itself.
+### Wildcards
+`*` is a [wildcard][4]. It matches zero or more characters, so `*.pdb` matches `ethane.pdb`, `propane.pdb`, and so on. On the other hand, `p*.pdb` only matches `pentane.pdb` and `propane.pdb`, because the 'p' at the front only matches itself.
 &gt;
 &gt; `?` is also a wildcard, but it only matches a single character. This means that `p?.pdb` matches `pi.pdb` or `p5.pdb`, but not `propane.pdb`. We can use any number of wildcards at a time: for example, `p*.p?*` matches anything that starts with a 'p' and ends with '.', 'p', and at least one more character (since the '?' has to match one character, and the final '*' can match any number of characters). Thus, `p*.p?*` would match `preferred.practice`, and even `p.pi` (since the first '*' can match no characters at all), but not `quality.practice` (doesn't start with 'p') or `preferred.p` (there isn't at least one character after the '.p').
 &gt;
@@ -760,16 +828,17 @@ If we run `wc -l` instead of just `wc`, the output shows only the number of line
 
 We can also use `-w` to get only the number of words, or `-c` to get only the number of characters.
 
+##redirect
 Which of these files is shortest? It's an easy question to answer when there are only six files, but what if there were 6000? Our first step toward a solution is to run the command:
 
-    $ wc -l *.pdb &gt; lengths
+    $ wc -l *.pdb > lengths
 
-The `&gt;` tells the shell to [redirect][5] the command's output to a file instead of printing it to the screen. The shell will create the file if it doesn't exist, or overwrite the contents of that file if it does. (This is why there is no screen output: everything that `wc` would have printed has gone into the file `lengths` instead.) `ls lengths` confirms that the file exists:
+The `>` tells the shell to [redirect][5] the command's output to a file instead of printing it to the screen. The shell will create the file if it doesn't exist, or overwrite the contents of that file if it does. (This is why there is no screen output: everything that `wc` would have printed has gone into the file `lengths` instead.) `ls lengths` confirms that the file exists:
 
     $ ls lengths
 
     lengths
-
+##cat
 We can now send the content of `lengths` to the screen using `cat lengths`. `cat` stands for "concatenate": it prints the contents of files one after another. There's only one file in this case, so `cat` just shows us what it contains:
 
     $ cat lengths
@@ -781,7 +850,7 @@ We can now send the content of `lengths` to the screen using `cat lengths`. `cat
       21  pentane.pdb
       15  propane.pdb
      107  total
-
+##sort
 Now let's use the `sort` command to sort its contents. We will also use the -n flag to specify that the sort is numerical instead of alphabetical. This does _not_ change the file; instead, it sends the sorted result to the screen:
 
     $ sort -n lengths
@@ -794,15 +863,16 @@ Now let's use the `sort` command to sort its contents. We will also use the -n f
      30  octane.pdb
     107  total
 
-We can put the sorted list of lines in another temporary file called `sorted-lengths` by putting `&gt; sorted-lengths` after the command, just as we used `&gt; lengths` to put the output of `wc` into `lengths`. Once we've done that, we can run another command called `head` to get the first few lines in `sorted-lengths`:
+##head
+We can put the sorted list of lines in another temporary file called `sorted-lengths` by putting `> sorted-lengths` after the command, just as we used `> lengths` to put the output of `wc` into `lengths`. Once we've done that, we can run another command called `head` to get the first few lines in `sorted-lengths`:
 
-    $ sort -n lengths &gt; sorted-lengths
+    $ sort -n lengths > sorted-lengths
     $ head -1 sorted-lengths
 
       9  methane.pdb
 
 Using the parameter `-1` with `head` tells it that we only want the first line of the file; `-20` would get the first 20, and so on. Since `sorted-lengths` contains the lengths of our files ordered from least to greatest, the output of `head` must be the file with the fewest lines.
-
+##pipe
 If you think this is confusing, you're in good company: even once you understand what `wc`, `sort`, and `head` do, all those intermediate files make it hard to follow what's going on. We can make it easier to understand by running `sort` and `head` together:
 
     $ sort -n lengths | head -1
@@ -817,25 +887,25 @@ We can use another pipe to send the output of `wc` directly to `sort`, which the
 
       9  methane.pdb
 
-This is exactly like a mathematician nesting functions like _sin(πx)2_ and saying "the square of the sine of _x_ times π". In our case, the calculation is "head of sort of line count of `*.pdb`".
 
+>
 Here's what actually happens behind the scenes when we create a pipe. When a computer runs a program—any program—it creates a [process][7] in memory to hold the program's software and its current state. Every process has an input channel called [standard input][8]. (By this point, you may be surprised that the name is so memorable, but don't worry: most Unix programmers call it "stdin". Every process also has a default output channel called [standard output][9] (or "stdout").
 
+>
 The shell is actually just another program. Under normal circumstances, whatever we type on the keyboard is sent to the shell on its standard input, and whatever it produces on standard output is displayed on our screen. When we tell the shell to run a program, it creates a new process and temporarily sends whatever we type on our keyboard to that process's standard input, and whatever the process sends to standard output to the screen.
-
-Here's what happens when we run `wc -l *.pdb &gt; lengths`. The shell starts by telling the computer to create a new process to run the `wc` program. Since we've provided some filenames as parameters, `wc` reads from them instead of from standard input. And since we've used `&gt;` to redirect output to a file, the shell connects the process's standard output to that file.
-
-If we run `wc -l *.pdb | sort -n` instead, the shell creates two processes (one for each process in the pipe) so that `wc` and `sort` run simultaneously. The standard output of `wc` is fed directly to the standard input of `sort`; since there's no redirection with `&gt;`, `sort`'s output goes to the screen. And if we run `wc -l *.pdb | sort -n | head -1`, we get three processes with data flowing from the files, through `wc` to `sort`, and from `sort` through `head` to the screen.
-
+>
+Here's what happens when we run `wc -l *.pdb > lengths`. The shell starts by telling the computer to create a new process to run the `wc` program. Since we've provided some filenames as parameters, `wc` reads from them instead of from standard input. And since we've used `>` to redirect output to a file, the shell connects the process's standard output to that file.
+>
+If we run `wc -l *.pdb | sort -n` instead, the shell creates two processes (one for each process in the pipe) so that `wc` and `sort` run simultaneously. The standard output of `wc` is fed directly to the standard input of `sort`; since there's no redirection with `>`, `sort`'s output goes to the screen. And if we run `wc -l *.pdb | sort -n | head -1`, we get three processes with data flowing from the files, through `wc` to `sort`, and from `sort` through `head` to the screen.
+>
 This simple idea is why Unix has been so successful. Instead of creating enormous programs that try to do many different things, Unix programmers focus on creating lots of simple tools that each do one job well, and that work well with each other. This programming model is called [pipes and filters][10]. We've already seen pipes; a [filter][11] is a program like `wc` or `sort` that transforms a stream of input into a stream of output. Almost all of the standard Unix tools can work this way: unless told to do otherwise, they read from standard input, do something with what they've read, and write to standard output.
-
+>
 The key is that any program that reads lines of text from standard input and writes lines of text to standard output can be combined with every other program that behaves this way as well. You can _and should_ write your programs this way so that you and other people can put those programs into pipes to multiply their power.
 
-&gt; #### Redirecting Input
-&gt;
-&gt; As well as using `&gt;` to redirect a program's output, we can use `&lt;` to redirect its input, i.e., to read from a file instead of from standard input. For example, instead of writing `wc ammonia.pdb`, we could write `wc &lt; ammonia.pdb`. In the first case, `wc` gets a command line parameter telling it what file to open. In the second, `wc` doesn't have any command line parameters, so it reads from standard input, but we have told the shell to send the contents of `ammonia.pdb` to `wc`'s standard input.
+#### Redirecting Input
+ As well as using `>` to redirect a program's output, we can use `<` to redirect its input, i.e., to read from a file instead of from standard input. For example, instead of writing `wc ammonia.pdb`, we could write `wc < ammonia.pdb`. In the first case, `wc` gets a command line parameter telling it what file to open. In the second, `wc` doesn't have any command line parameters, so it reads from standard input, but we have told the shell to send the contents of `ammonia.pdb` to `wc`'s standard input.
 
-### Nelle's Pipeline: Checking Files
+# Nelle's Pipeline: Checking Files
 
 Nelle has run her samples through the assay machines and created 1520 files in the `north-pacific-gyre/2012-07-03` directory described earlier. As a quick sanity check, she types:
 
@@ -880,12 +950,14 @@ Those numbers look good—but what's that 'Z' doing there in the third-to-last l
 
 Sure enough, when she checks the log on her laptop, there's no depth recorded for either of those samples. Since it's too late to get the information any other way, she must exclude those two files from her analysis. She could just delete them using `rm`, but there are actually some analyses she might do later where depth doesn't matter, so instead, she'll just be careful later on to select files using the wildcard expression `[*AB].txt`. As always, the '*' matches any number of characters; the expression [`AB]` matches either an 'A' or a 'B', so this matches all the valid data files she has.
 
+---
 #### Key Points
 
-* `command &gt; file` redirects a command's output to a file.
+* `command > file` redirects a command's output to a file.
 * `first | second` is a pipeline: the output of the first command is used as the input to the second.
 * The best way to use the shell is to use pipes to combine simple single-purpose programs (filters).
 
+<!--
 If we run `sort` on this file:
 
     10
@@ -914,7 +986,7 @@ Explain why `-n` has this effect.
 
 What is the difference between:
 
-    wc -l &lt; mydata.dat
+    wc -l < mydata.dat
 
 and:
 
@@ -972,6 +1044,7 @@ What other command(s) could be added to this in a pipeline to find out what anim
 
 [Email][12] [Twitter][13] [RSS][14] [GitHub][15] [IRC][16] [License][17] [Bug Report][18]
 
+-->
 [1]: https://github.com/swcarpentry/bc
 [2]: http://sophieclayton.github.io/img/software-carpentry-banner.png
 [3]: http://software-carpentry.org "Software Carpentry"
