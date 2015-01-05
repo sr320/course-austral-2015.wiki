@@ -44,7 +44,6 @@ SageMath Cloud
 
 Galaxy
 
-* Create Acccount
 
 
 
