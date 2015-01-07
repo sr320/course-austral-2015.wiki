@@ -8,4 +8,14 @@ Welcome to the wiki associated with the GitHub repository for the course
 
 ---
 This wiki will be the primary means of keeping a lab notebook, and collaboration.    
-The Issues feature will also be key for discussion
+
+The Issues feature will also be key for discussion.
+
+---
+
+#Schedule
+
+Day          | Physiology        | CCS           | Module
+------------ | -------------     | ------------  |------------
+Monday       | Cell and Membranes| Shell         | Intro DataPlay  
+Tuesday      | Environment Stress| Content Cell  | 

@@ -14,6 +14,7 @@
 
 ###Local Software
 
+* [Git Bash for Windows](https://msysgit.github.io/)
 * [IPython](http://ipython.org)
 
 
@@ -34,7 +35,7 @@ iPlant Collaborative
 
 SQLShare   
   
-* Run Query to ....
+* Run Query to get all Proteins where name contains the word `immune` in the file `UniprotProtNamesReviewed_yes20130610`
 
 SageMath Cloud
 
