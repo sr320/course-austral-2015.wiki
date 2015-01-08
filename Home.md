@@ -17,5 +17,9 @@ The Issues feature will also be key for discussion.
 
 Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
-Monday       | Cell and Membranes| Shell         | Intro DataPlay  
-Tuesday      | Environment Stress| Content Cell  | 
+Monday       | Cell and Membranes| Shell         | Annotation  
+Tuesday      | Environment Stress| Git & IPython | Rna-Seq
+Wednesday    | Acidification     | TBD           | Genome Browser
+Wednesday    | Acidification     | TBD           | Genome Browser
+
+

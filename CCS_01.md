@@ -14,8 +14,10 @@
 
 ###Local Software
 
-* [Git Bash for Windows](https://msysgit.github.io/)
+* Git (MacOSX) For OS X 10.8 and higher, install Git for Mac by downloading and running the [installer](http://git-scm.com/downloads).
+* [Git Bash for Windows](https://msysgit.github.io/) This will provide you with both Git and Bash in the Git Bash program.
 * [IPython](http://ipython.org)
+* [IGV](http://www.broadinstitute.org/software/igv/download)
 
 
 ---
@@ -23,7 +25,7 @@
 
 GitHub      
 
-* Create Repository  ??? fork?  
+* Create Repository  
 * Answer Issue #    
 
 iPlant Collaborative
@@ -49,8 +51,15 @@ Galaxy
 * Create Account
 
 
+---
 
+#Basics       
 
+**The Bash Shell** - Bash is a commonly-used shell. Using a shell gives you more power to do more tasks more quickly with your computer.
+
+**Git** - Git is a state-of-the-art version control system. It lets you track who made changes to what when and has options for easily updating a shared or public version of your code on github.com.
+
+**SQL** - SQL is a specialized programming language used with databases. 
 
 
 
@@ -58,7 +67,8 @@ Galaxy
 #The Unix Shell
 
 *credit*:    
-[![sc](http://eagle.fish.washington.edu/cnidarian/skitch/Files_and_Directories_1A575F8C.png)](http://software-carpentry.org/)     
+[![sc](http://eagle.fish.washington.edu/cnidarian/skitch/Files_and_Directories_1A575F8C.png)](http://software-carpentry.org/)   
+Copyright (c) Software Carpentry      
 see also    
 <http://sophieclayton.github.io/2015-01-15-uw/novice/shell/>
 
