@@ -13,10 +13,10 @@
 Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
 Monday       | Cell and Membranes| Shell         | Annotation  
-<<<<<<< HEAD
 Tuesday      | Environment Stress| Git & IPython | Rna-Seq
 Wednesday    | Acidification     | TBD           | Genome Browser
-Thursday     | Acidification     | TBD           | Genome Browser
+Thursday     | Epigenetics       | TBD           | SNP
+Friday       | Disease           | TBD           | Wrap-up
 
 ---
 _Instructor_:      
@@ -58,13 +58,6 @@ Please review content below
 
 _Optional_     
 Below are recommended software / services that I believe are useful and we will cover in come degree during the course.
-=======
-Tuesday      | Environment Stress| Git & IPython | RNA-Seq
-Wednesday    | Acidification     | TBD           | Genome Browser
-Thursday     | Epigenetics       | TBD           | SNPs
-Friday       | Disease           | TBD           | Wrap-up
-
->>>>>>> FETCH_HEAD
 
 * [IPython](http://ipython.org)
 * [CoLaboratory Juptyer](http://colaboratory.jupyter.org/welcome/)
