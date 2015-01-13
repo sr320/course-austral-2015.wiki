@@ -13,10 +13,10 @@
 Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
 Monday       | Cell and Membranes| Shell         | Annotation  
-Tuesday      | Environment Stress| Git & IPython | RNA-Seq
+Tuesday      | Environmental Stress| Git & IPython | RNA-Seq
 Wednesday    | Acidification     | TBD           | Genome Browser
 Thursday     | Epigenetics       | TBD           | SNP
-Friday       | Disease           | TBD           | Wrap-up
+Friday       | Disease and Climate| TBD           | Wrap-up
 
 ---
 _Instructor_:      
@@ -35,8 +35,8 @@ This is a five day course with AM lectures and hands-on bioinformatics modules i
 3) Hands-on experience with genomic datasets**
 
 *Bonus Goal*    
-Write two short papers:   
-1) Characterization and Annotation of two _Piura_ transcriptomes    
+Two short products:   
+1) Characterization and Annotation of _Piura_ transcriptomes    
 2) Temperature influence on oyster DNA methylation and gene expression
 
 ---
@@ -60,7 +60,6 @@ _Optional_
 Below are recommended software / services that I believe are useful and we will cover in come degree during the course.
 
 * [IPython](http://ipython.org)
-* [CoLaboratory Juptyer](http://colaboratory.jupyter.org/welcome/)
 * [R](http://www.r-project.org)
 * [IGV](http://www.broadinstitute.org/igv/) (registration required)
 * [TextWranger (Mac)](http://www.barebones.com/products/textwrangler/)
