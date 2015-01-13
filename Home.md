@@ -13,7 +13,7 @@
 Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
 Monday       | Cell and Membranes| Shell         | Annotation  
-Tuesday      | Environment Stress| Git & IPython | Rna-Seq
+Tuesday      | Environment Stress| Git & IPython | RNA-Seq
 Wednesday    | Acidification     | TBD           | Genome Browser
 Thursday     | Epigenetics       | TBD           | SNP
 Friday       | Disease           | TBD           | Wrap-up
