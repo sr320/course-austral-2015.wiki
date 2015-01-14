@@ -1,0 +1,1 @@
+[Quizzes](https://github.com/sr320/austral/labels/Class%20Question)
