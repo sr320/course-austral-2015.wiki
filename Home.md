@@ -35,9 +35,10 @@ This is a five day course with AM lectures and hands-on bioinformatics modules i
 3) Hands-on experience with genomic datasets**
 
 *Bonus Goal*    
-Two short products:   
+Products:   
 1) Characterization and Annotation of _Piura_ transcriptomes    
-2) Temperature influence on oyster DNA methylation and gene expression
+2) Temperature influence on oyster DNA methylation and gene expression in oysters (_Crassostrea gigas_)  
+3) Intragenic SNP variation between _Piura_ and _Concholepas_ 
 
 ---
 
