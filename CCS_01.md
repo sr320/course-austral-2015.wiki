@@ -311,6 +311,7 @@ because `/data` is an **absolute path**:
 ```
 $ ls -F /data
 ```
+
 ``` 
 access.log    backup/    hardware.cfg
 network.cfg
@@ -346,7 +347,8 @@ which is a bit misleading:
 the command doesn't change the directory,
 it changes the shell's idea of what directory we are in.
 
-```$ cd data
+```
+$ cd data
 ```
 
 `cd` doesn't print anything,
