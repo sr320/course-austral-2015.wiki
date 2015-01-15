@@ -492,7 +492,8 @@ $ ls nor
 and then presses tab,
 the shell automatically completes the directory name for her:
 
-```$ ls north-pacific-gyre/
+```
+$ ls north-pacific-gyre/
 ```
 
 If she presses tab again,
