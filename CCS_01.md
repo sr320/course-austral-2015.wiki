@@ -84,6 +84,11 @@ see also
 > *   Identify the actual command, flags, and filenames in a command-line call.
 > *   Demonstrate the use of tab completion, and explain its advantages.
 
+---
+[Files for this exercise](https://www.dropbox.com/s/lqldl2zghaa3en4/filesystem.zip?dl=0)
+
+
+
 The part of the operating system responsible for managing files and directories
 is called the **file system**.
 It organizes our data into files,
