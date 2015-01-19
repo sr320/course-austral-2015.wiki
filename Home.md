@@ -12,7 +12,7 @@
 
 Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
-Monday       | Cell and Membranes| Shell         | Annotation  
+Monday       | [Cell and Membranes](https://dl.dropboxusercontent.com/u/115356/austral/01_Introduction_f.pdf)| [Shell](https://github.com/sr320/austral/wiki/CCS_01)         | [Annotation](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/00_Piura.ipynb)  
 Tuesday      | Environmental Stress| Git & IPython | RNA-Seq
 Wednesday    | Acidification     | TBD           | Genome Browser
 Thursday     | Epigenetics       | TBD           | SNP
@@ -65,4 +65,3 @@ Below are recommended software / services that I believe are useful and we will 
 * [IGV](http://www.broadinstitute.org/igv/) (registration required)
 * [TextWranger (Mac)](http://www.barebones.com/products/textwrangler/)
 * [Galaxy](https://usegalaxy.org)
-
