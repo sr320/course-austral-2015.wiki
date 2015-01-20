@@ -18,16 +18,17 @@ Picture of membrane
 
 
 Thought this might be useful. Here are a few code words for Terminal, iPython, etc.
-Ls: lists directory content
-Cd: goes to the specified directory
-Pwd: displays path
-Cd..: goes up one directory level
-Mkdir: creates a directory
-Nano: opens a text editor
-Rm: removes or deletes a directory or file
-WC: word count, with the modifier -L it counts the lines of text
-Cat: concatenate
-Sort: sorts and selects
-Head: shows the first lines of a text file
-Tail: shows the last lines of a text file
-./: runs a program
+
+* Ls: lists directory content     
+* Cd: goes to the specified directory
+* Pwd: displays path      
+* Cd..: goes up one directory level      
+* Mkdir: creates a directory       
+* Nano: opens a text editor        
+* Rm: removes or deletes a directory or file    
+* WC: word count, with the modifier -L it counts the lines of text    
+* Cat: concatenate    
+* Sort: sorts and selects    
+* Head: shows the first lines of a text file    
+* Tail: shows the last lines of a text file    
+* ./: runs a program    
