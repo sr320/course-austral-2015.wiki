@@ -16,3 +16,18 @@ Picture of membrane
 * We had to convert SFF file to Fastq in Iplant.
 * We had check the quality of reads from massive sequencing data and trim them to improve their quality, using Apps from iPlant.
 
+
+Thought this might be useful. Here are a few code words for Terminal, iPython, etc.
+Ls: lists directory content
+Cd: goes to the specified directory
+Pwd: displays path
+Cd..: goes up one directory level
+Mkdir: creates a directory
+Nano: opens a text editor
+Rm: removes or deletes a directory or file
+WC: word count, with the modifier -L it counts the lines of text
+Cat: concatenate
+Sort: sorts and selects
+Head: shows the first lines of a text file
+Tail: shows the last lines of a text file
+./: runs a program
