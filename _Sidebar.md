@@ -7,3 +7,5 @@
 
 
 [Blast Output Complete](https://raw.githubusercontent.com/sr320/austral/master/modules/data/Piura_v1_uniprot_sprot.tab)
+
+[SQLShare output -GOSlim](https://raw.githubusercontent.com/sr320/austral/master/modules/data/Piura_v1_GOslim.tab)
