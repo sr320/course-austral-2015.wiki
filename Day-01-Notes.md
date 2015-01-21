@@ -17,6 +17,10 @@ Picture of membrane
 * We had check the quality of reads from massive sequencing data and trim them to improve their quality, using Apps from iPlant.
 
 
+* [Bash code examples from Roberts Lab](https://github.com/sr320/LabDocs/blob/master/code/bash.md)
+
+
+
 Thought this might be useful. Here are a few code words for Terminal, iPython, etc.
 
 * Ls: lists directory content     
@@ -32,3 +36,10 @@ Thought this might be useful. Here are a few code words for Terminal, iPython, e
 * Head: shows the first lines of a text file    
 * Tail: shows the last lines of a text file    
 * ./: runs a program    
+
+
+
+####SQLSHARE
+
+* [SQLSHARE code examples from Roberts Lab](https://github.com/sr320/LabDocs/blob/master/code/sqlshare.md)
+* [Video of Recent Talk on SQLShare](https://panopto.uw.edu/Panopto/Content/Sessions/35bb9478-5c64-41f2-b8ec-3c718fdd0c6c/ca8719d0-632c-41f8-90d7-6b1218cd8074-25d364f2-4c8f-490d-8a16-a66198576835.mp4?invocationId=3f7958eb-8da1-e411-8906-06c17400005a) - [source](https://github.com/sr320/escience-talk-sqlshare-2015)
