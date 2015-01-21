@@ -11,7 +11,7 @@ see also
 <http://sophieclayton.github.io/2015-01-15-uw/novice/git/index.html>
 
 #Version Control with Git
-Version control is the lab notebook of the digital world: it's what professionals use to keep track of what they've done and to collaborate with other people. Every large software development project relies on it, and most programmers use it for their small jobs as well. And it isn't just for software: books (like this one), papers, small data sets, and anything that changes over time or needs to be shared can and should be stored in a version control system.
+Version control is the lab notebook of the digital world: it's what professionals use to keep track of what they've done and to collaborate with other people. Every large software development project relies on it, and most programmers use it for their small jobs as well. And it isn't just for software: books, papers, small data sets, and anything that changes over time or needs to be shared can and should be stored in a version control system.
 
 1. [Introducing Version Control](http://sophieclayton.github.io/2015-01-15-uw/novice/git/00-intro.html)
 2. [A Better Kind of Backup](http://sophieclayton.github.io/2015-01-15-uw/novice/git/01-backup.html)
