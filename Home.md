@@ -14,9 +14,9 @@ Day          | Physiology        | CCS           | Module
 ------------ | -------------     | ------------  |------------
 Monday       | [Cell and Membranes](https://dl.dropboxusercontent.com/u/115356/austral/01_Introduction_f.pdf)| [Shell](https://github.com/sr320/austral/wiki/CCS_01)         | [Annotation](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/00_Piura.ipynb)  
 Tuesday      | [Environmental Stress](https://dl.dropboxusercontent.com/u/115356/austral/02_Environment_f.pdf)| [Shell](https://github.com/sr320/austral/wiki/CCS_01)         | [Annotation](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/00_Piura.ipynb)  
-Wednesday    | Acidification     | Git & IPython | RNA-Seq
-Thursday     | Epigenetics       | TBD           | SNP
-Friday       | Disease and Climate| TBD           | Wrap-up
+Wednesday    | Epigenetics      | Git & IPython | RNA-Seq
+Thursday     | Disease and Climate       | TBD           | SNP
+Friday       | Presentations | TBD           | Lab Tour
 
 ---
 _Instructor_:      
