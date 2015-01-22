@@ -15,7 +15,7 @@ Day          | Physiology        | CCS           | Module
 Monday       | [Cell and Membranes](https://dl.dropboxusercontent.com/u/115356/austral/01_Introduction_f.pdf)| [Shell](https://github.com/sr320/austral/wiki/CCS_01)         | [Annotation](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/00_Piura.ipynb)  
 Tuesday      | [Environmental Stress](https://dl.dropboxusercontent.com/u/115356/austral/02_Environment_f.pdf)| [Shell](https://github.com/sr320/austral/wiki/CCS_01)         | [Annotation](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/01-Piura-Annotation/00_Piura.ipynb)  
 Wednesday    | Epigenetics [General](https://dl.dropboxusercontent.com/u/115356/austral/Epigenetics_general.pdf) &[Plasticity](https://dl.dropboxusercontent.com/u/115356/austral/Epigenetics_plasticity.pdf)      | [Git & IPython](https://github.com/sr320/austral/wiki/CCS_02) | [RNA-Seq](https://github.com/sr320/ASI-rna-seq/blob/master/notebook/rna-seq_cgigas.md)
-Thursday     | [Disease](/Users/sr320/Dropbox/Public/austral/Host_Response.pdf) & [Open Science](https://dl.dropboxusercontent.com/u/115356/austral/Open_Science.pdf)       | TBD           | SNP
+Thursday     | [Disease](/Users/sr320/Dropbox/Public/austral/Host_Response.pdf) & [Open Science](https://dl.dropboxusercontent.com/u/115356/austral/Open_Science.pdf)       | TBD           | [SNP](http://nbviewer.ipython.org/github/sr320/austral/blob/master/modules/04-Chile-SNP/00-Com-SNPs.ipynb)
 Friday       | Presentations | TBD           | Lab Tour
 
 ---
